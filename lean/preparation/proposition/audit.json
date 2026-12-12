@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The fixed input eleven has real part greater than one and is away from the pole at one.",
+      "clause": "en-question",
+      "conclusion": "The equality forces the real witness to be the zeta value at eleven, so the conjunction asserts precisely the irrationality of that value.",
+      "definitions": "Mathlib's Irrational predicate means that the real witness is outside the image of the rational numbers in the reals.",
+      "dependencies": "The assertion uses the same Riemann zeta function, real irrationality predicate and real-to-complex embedding as the pinned upstream declaration.",
+      "hypotheses": "The question is unconditional, and the real representative exists because the Dirichlet series at eleven converges to a real number.",
+      "nonvacuity": "The real series supplies a witness for the equality, and the injective embedding leaves only that witness eligible for the irrationality predicate.",
+      "quantifiers": "The assertion fixes the argument eleven and existentially quantifies only the real representative of the complex zeta value.",
+      "scope_and_credit": "The Formal Conjectures Authors record the individual question. Zudilin's four-value theorem requires at least one irrational value, and Fauzan's theorem at five supplies one even if the value at eleven is rational.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first summand is one, and the series converges absolutely because its positive exponent is greater than one.",
+      "clause": "en-definition",
+      "conclusion": "Taking the sum and using the real-to-complex embedding yields exactly the equality fragment with the displayed real series as the witness.",
+      "definitions": "At the complex argument eleven, the shifted Dirichlet-series formula for riemannZeta has terms equal to the images of the real numbers one divided by the eleventh powers of the positive integers.",
+      "dependencies": "Mathlib's zeta_eq_tsum_one_div_nat_add_one_cpow gives the complex series, and continuity of the real-to-complex embedding identifies its sum with the embedded real series.",
+      "hypotheses": "The shifted series formula applies because the real part of the argument is eleven and eleven is greater than one.",
+      "nonvacuity": "Absolute convergence gives a finite real sum, and injectivity of the embedding determines its real representative uniquely.",
+      "quantifiers": "The positive integer summation index runs from one to infinity, and the equality concerns the real witness in the surrounding existential quantifier.",
+      "scope_and_credit": "The Dirichlet series identifies the real number under discussion, while Zudilin's theorem concerns the irrationality of at least one member of a four-value set.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The argument eleven lies in the region of absolute convergence of the series defining the zeta value.",
+      "clause": "zh-question",
+      "conclusion": "Existence of an irrational real witness with the required complex image is equivalent to irrationality of the real zeta value at eleven.",
+      "definitions": "The Chinese term for an irrational number corresponds to Irrational on the real witness, which excludes every real number represented by a rational number.",
+      "dependencies": "The equivalence uses real irrationality and injectivity of the real-to-complex embedding applied to Mathlib's riemannZeta at eleven.",
+      "hypotheses": "The Chinese question imposes no extra premise, and the real zeta value exists by convergence of the series at eleven.",
+      "nonvacuity": "The zeta value at eleven is real, so the equality condition selects a unique candidate for irrationality.",
+      "quantifiers": "The Chinese question fixes the argument eleven, and the Lean existential quantifier ranges over a real value with that fixed image.",
+      "scope_and_credit": "The translation preserves the single value recorded by the Formal Conjectures Authors. Apéry's value at three and Fauzan's value at five are distinct arguments, and Rivoal's infinitude conclusion allows any one fixed argument to be omitted.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The sum starts at one and every term has a positive, nonzero denominator.",
+      "clause": "zh-definition",
+      "conclusion": "Under the real-to-complex embedding the displayed sum equals riemannZeta at eleven, as the equality fragment requires.",
+      "definitions": "The series is the real Dirichlet series of the Riemann zeta function at eleven, whose sum maps to the complex value in the Lean equality.",
+      "dependencies": "The shifted formula zeta_eq_tsum_one_div_nat_add_one_cpow and preservation of the convergent sum under the real-to-complex embedding yield the stated interpretation.",
+      "hypotheses": "The real part of the argument is greater than one, which guarantees absolute convergence of the classical zeta series.",
+      "nonvacuity": "The series converges to a real number and thereby supplies a value for the equality before irrationality is imposed.",
+      "quantifiers": "The summation in the Chinese definition ranges over positive integers with the exponent fixed at minus eleven.",
+      "scope_and_credit": "The series fixes an individual real value at eleven, while the source attribution credits the Formal Conjectures Authors for documenting the corresponding open assertion.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3bacc6a0c1f2394a807fe3506feb272ac42f8d558333f156649ec751022756ae",
+  "repository": "lean4human/L4H-20261212-195626-31A7-RiemannZetaAtElevenIsIrrational",
+  "reviewer_operation": "site-review-SP2Xi1k0VnDG39KSnG7g2FR3sQsaS2eykzOWQ_izoDc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen English and Chinese questions reproduce the full single-value assertion in RiemannZetaValues.irrational_eleven, lines 61–66 of FormalConjectures/Wikipedia/RiemannZetaValues.lean at commit 9bc65daced6ad17f08f3fada894af359ce75c38b. Its complete mathematical content is irrationality of the classical Riemann zeta value at eleven, with no free input or additional hypothesis. Zudilin's 2001 Russian Mathematical Surveys article, DOI 10.1070/RM2001v056n04ABEH000427, and his 2004 exposition, Section 8, Theorem 3, establish a disjunction over the values at five, seven, nine and eleven. Fauzan's Zenodo preprint v1, DOI 10.5281/zenodo.22826419, Theorem 1.1, establishes irrationality at five, which already makes Zudilin's disjunction true for either rationality status at eleven. Apéry's 1979 theorem at three concerns a different value. Rivoal's 2000 Theorem 1 implies infinitely many irrational odd zeta values, a conclusion compatible with omitting eleven. The cited results leave the individual question at eleven open.",
+  "source_digest": "01b6c828d331893b4253c767d6b5615e948f480ec4de95693b6e6898b8d39fd3",
+  "target_id": "proposition"
+}
