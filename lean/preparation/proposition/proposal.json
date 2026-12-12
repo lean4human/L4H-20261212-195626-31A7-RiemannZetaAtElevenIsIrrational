@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Is $\\zeta(11)$ irrational?",
+      "id": "en-question",
+      "lean_fragment": "∃ x : ℝ, Irrational x ∧ riemannZeta (11 : ℂ) = (x : ℂ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$\\zeta$ is the Riemann zeta function. The value is real and given by $\\sum_{m=1}^\\infty m^{-11}$.",
+      "id": "en-definition",
+      "lean_fragment": "riemannZeta (11 : ℂ) = (x : ℂ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$\\zeta(11)$ 是无理数吗？",
+      "id": "zh-question",
+      "lean_fragment": "∃ x : ℝ, Irrational x ∧ riemannZeta (11 : ℂ) = (x : ℂ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$\\zeta$ 是黎曼 ζ 函数。该处取值为实数，由 $\\sum_{m=1}^\\infty m^{-11}$ 给出。",
+      "id": "zh-definition",
+      "lean_fragment": "riemannZeta (11 : ℂ) = (x : ℂ)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-e2e080524d9e6a0f1cbb7f14dd46bb131c016f8e",
+  "reading": {
+    "en": {
+      "contribution": "The Lean target gives a precise statement about the real zeta value at eleven. A proof would establish irrationality, and a disproof would establish rationality.",
+      "credit": "The Formal Conjectures Authors record the question at eleven. Wadim Zudilin proved that at least one of the values at five, seven, nine and eleven is irrational. Aabir Fauzan proved irrationality at five in the cited preprint.",
+      "motivation": "Irrationality theorems about families of odd zeta values can leave the arithmetic nature of a particular value unresolved. This question asks whether the Riemann zeta value at eleven can be written as a ratio of integers.",
+      "statement": "Is $\\zeta(11)$ irrational?",
+      "title": "Irrationality of the Riemann zeta function at eleven"
+    },
+    "zh": {
+      "contribution": "Lean 目标精确表述了十一处实数取值的无理性。证明该命题即可确立无理性，否证该命题即可确立有理性。",
+      "credit": "Formal Conjectures 的作者记录了十一处的单值问题。瓦季姆·祖迪林证明了五、七、九和十一处的取值中至少有一个是无理数。阿比尔·福赞在所引预印本中证明了五处的取值是无理数。",
+      "motivation": "关于一组奇整数处泽塔值的无理性定理，有时仍无法判定某个指定值的算术性质。这道题问黎曼泽塔函数在十一处的值能否写成两个整数之比。",
+      "statement": "$\\zeta(11)$ 是无理数吗？",
+      "title": "黎曼泽塔函数在十一处的无理性"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-195626-31A7-RiemannZetaAtElevenIsIrrational",
+  "review_scope": {
+    "boundary_cases": "The argument eleven lies strictly inside the half-plane of absolute convergence, and the first denominator in the displayed series is one.",
+    "correspondence": {
+      "conclusion": "The target asserts that the unique real number whose image equals riemannZeta evaluated at eleven is irrational.",
+      "correspondence": "The frozen target makes the upstream real witness type, complex argument type and real-to-complex coercion explicit. Injectivity of the embedding identifies any witness with the real zeta value in the manuscript.",
+      "definitions": "At eleven the Dirichlet series of the Riemann zeta function is the absolutely convergent sum of the inverse eleventh powers of the positive integers. Its complex value is the image of that real sum under the standard real-to-complex embedding.",
+      "hypotheses": "The argument is the fixed integer eleven. The series convergence condition is met because the real part of eleven is greater than one, so the target requires no additional hypothesis.",
+      "reviewer": "site-review-SP2Xi1k0VnDG39KSnG7g2FR3sQsaS2eykzOWQ_izoDc",
+      "scope": "The proposition concerns the single classical Riemann zeta value at eleven. The separate universal conjecture for odd arguments and the four-value disjunction have distinct scopes.",
+      "source_statement": "The fixed Formal Conjectures declaration RiemannZetaValues.irrational_eleven asks whether the Riemann zeta value at eleven is irrational."
+    },
+    "dependencies": "The declaration uses Mathlib's riemannZeta, Irrational and the real-to-complex coercion. The series interpretation follows from zeta_eq_tsum_one_div_nat_add_one_cpow at eleven and the fact that the embedding of the reals into the complexes preserves the convergent series.",
+    "domains": "The input to riemannZeta and the equality are complex. The series value and the irrationality predicate are real, and the summation runs over positive integers.",
+    "nonvacuity": "The real series converges and gives a unique real number satisfying the equality in the target. The remaining requirement is that this number be irrational.",
+    "preparer": "site-publication-e2e080524d9e6a0f1cbb7f14dd46bb131c016f8e",
+    "reviewer": "site-review-SP2Xi1k0VnDG39KSnG7g2FR3sQsaS2eykzOWQ_izoDc",
+    "source_sha256": "01b6c828d331893b4253c767d6b5615e948f480ec4de95693b6e6898b8d39fd3",
+    "target_digest": "db00f6b7ae068403141f6ecb044641ec8bd9b4500e50d385f5ae6edcf85a9fe9"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "The Formal Conjectures Authors"
+    ],
+    "locator": "Particular values of the Riemann zeta function, irrational_eleven",
+    "path": "README.md",
+    "prior_credit": "The credited project documents this individual question. Zudilin’s result concerns a disjunction across four values. Fauzan’s later result settles the value at five.",
+    "revision": "e2e080524d9e6a0f1cbb7f14dd46bb131c016f8e",
+    "sha256": "01b6c828d331893b4253c767d6b5615e948f480ec4de95693b6e6898b8d39fd3"
+  },
+  "source_digest": "01b6c828d331893b4253c767d6b5615e948f480ec4de95693b6e6898b8d39fd3",
+  "sources": {
+    "README.md": {
+      "sha256": "01b6c828d331893b4253c767d6b5615e948f480ec4de95693b6e6898b8d39fd3"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\n∃ x : ℝ, Irrational x ∧ riemannZeta (11 : ℂ) = (x : ℂ)\n)\n",
+    "state": "preparing",
+    "target_digest": "db00f6b7ae068403141f6ecb044641ec8bd9b4500e50d385f5ae6edcf85a9fe9"
+  },
+  "target_id": "proposition"
+}

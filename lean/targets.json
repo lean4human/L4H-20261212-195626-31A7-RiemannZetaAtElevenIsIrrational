@@ -24,6 +24,30 @@
           "value": "该命题可独立判定十一处的取值是否为有理数。"
         }
       },
+      "review": {
+        "boundary_cases": "The argument eleven lies strictly inside the half-plane of absolute convergence, and the first denominator in the displayed series is one.",
+        "correspondence": {
+          "conclusion": "The target asserts that the unique real number whose image equals riemannZeta evaluated at eleven is irrational.",
+          "correspondence": "The frozen target makes the upstream real witness type, complex argument type and real-to-complex coercion explicit. Injectivity of the embedding identifies any witness with the real zeta value in the manuscript.",
+          "definitions": "At eleven the Dirichlet series of the Riemann zeta function is the absolutely convergent sum of the inverse eleventh powers of the positive integers. Its complex value is the image of that real sum under the standard real-to-complex embedding.",
+          "hypotheses": "The argument is the fixed integer eleven. The series convergence condition is met because the real part of eleven is greater than one, so the target requires no additional hypothesis.",
+          "reviewer": "site-review-SP2Xi1k0VnDG39KSnG7g2FR3sQsaS2eykzOWQ_izoDc",
+          "scope": "The proposition concerns the single classical Riemann zeta value at eleven. The separate universal conjecture for odd arguments and the four-value disjunction have distinct scopes.",
+          "source_statement": "The fixed Formal Conjectures declaration RiemannZetaValues.irrational_eleven asks whether the Riemann zeta value at eleven is irrational."
+        },
+        "dependencies": "The declaration uses Mathlib's riemannZeta, Irrational and the real-to-complex coercion. The series interpretation follows from zeta_eq_tsum_one_div_nat_add_one_cpow at eleven and the fact that the embedding of the reals into the complexes preserves the convergent series.",
+        "domains": "The input to riemannZeta and the equality are complex. The series value and the irrationality predicate are real, and the summation runs over positive integers.",
+        "evidence": {
+          "audit_sha256": "7b7a346ff52e63dca16fa3edc5045116b7ad754efe9d34a97df96f2ef5b84752",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3bacc6a0c1f2394a807fe3506feb272ac42f8d558333f156649ec751022756ae"
+        },
+        "nonvacuity": "The real series converges and gives a unique real number satisfying the equality in the target. The remaining requirement is that this number be irrational.",
+        "preparer": "site-publication-e2e080524d9e6a0f1cbb7f14dd46bb131c016f8e",
+        "reviewer": "site-review-SP2Xi1k0VnDG39KSnG7g2FR3sQsaS2eykzOWQ_izoDc",
+        "source_sha256": "01b6c828d331893b4253c767d6b5615e948f480ec4de95693b6e6898b8d39fd3",
+        "target_digest": "db00f6b7ae068403141f6ecb044641ec8bd9b4500e50d385f5ae6edcf85a9fe9"
+      },
       "source": {
         "authors": [
           "The Formal Conjectures Authors"
@@ -34,7 +58,7 @@
         "revision": "e2e080524d9e6a0f1cbb7f14dd46bb131c016f8e",
         "sha256": "01b6c828d331893b4253c767d6b5615e948f480ec4de95693b6e6898b8d39fd3"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "db00f6b7ae068403141f6ecb044641ec8bd9b4500e50d385f5ae6edcf85a9fe9"
     }
   }
